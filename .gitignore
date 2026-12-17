@@ -1,6 +1,8 @@
 # Virtual environment
 venv/
+.venv/
 env/
+.env/
 
 # Python cache
 __pycache__/
@@ -25,3 +27,6 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Github
+.github/
